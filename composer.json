@@ -1,0 +1,19 @@
+{
+    "name": "conce/api-postman",
+    "description": "Laboratorio de API con JWT y PHP",
+    "type": "project",
+    "require": {
+        "firebase/php-jwt": "^7.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Conce\\ApiPostman\\": "Api/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Carlos29-ux",
+            "email": "carlos.concepcion2@utp.ac.pa"
+        }
+    ]
+}

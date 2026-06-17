@@ -1,0 +1,6 @@
+# Credenciales y configuración sensible
+Config.php
+
+# Dependencias de Composer (se regeneran con "composer install")
+vendor/
+
