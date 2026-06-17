@@ -4,7 +4,7 @@
 > **Curso:** Desarrollo de Software VII · Universidad Tecnológica de Panamá  
 > **Instructor:** Ing. Irina Fong  
 > **Semestre:** I Semestre 2026  
-> **Grupo:** 1GS131 / 1GS132 / 1GS133
+> **Grupo:** 1GS131 
 
 ---
 
@@ -12,8 +12,8 @@
 
 | Campo | Detalle |
 |-------|---------|
-| **Nombre** | Carlos Concepción |
-| **Correo** | carlos.concepcion2@utp.ac.pa |
+| **Nombre** | Carlos Concepción - Joseph Guerra |
+| **Correo** | carlos.concepcion2@utp.ac.pa - joseph.guerra1@utp.ac.pa |
 | **Grupo** | 1GS131 |
 | **Fecha de Entrega** | 17 de junio de 2026 |
 
@@ -82,17 +82,7 @@ CREATE TABLE usuarios (
 );
 ```
 
-### 3. Crear el usuario admin con contraseña hasheada
-
-Ejecuta el script `crear_admin.php` en el navegador UNA sola vez:
-
-```
-http://localhost/API-POSTMAN/crear_admin.php
-```
-
-Esto guarda la contraseña del administrador con `password_hash()` + `PASSWORD_BCRYPT` en la base de datos. **Elimina ese archivo después de usarlo.**
-
-### 4. Instalar dependencias con Composer
+### 3. Instalar dependencias con Composer
 
 Desde la raíz del proyecto en la terminal:
 
@@ -102,7 +92,7 @@ composer install
 
 Esto descarga `firebase/php-jwt` y genera el autoloader en `vendor/`.
 
-### 5. Configurar credenciales
+### 4. Configurar credenciales
 
 Abre `Config.php` y ajusta según tu entorno:
 
