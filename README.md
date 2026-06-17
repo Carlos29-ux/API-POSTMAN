@@ -1,3 +1,5 @@
+# 🧪 Laboratorio: Desarrollo y Pruebas de una API REST con PHP y Postman
+
 # 🔐 API REST con PHP + JWT — Seguridad Stateless
 
 > **Laboratorio:** Desarrollo y Pruebas de una API REST con PHP y Postman  
